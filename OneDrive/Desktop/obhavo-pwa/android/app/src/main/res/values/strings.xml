@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">HavoUZ</string>
+    <string name="title_activity_main">HavoUZ</string>
+    <string name="package_name">uz.havouz.app</string>
+    <string name="custom_url_scheme">uz.havouz.app</string>
+</resources>
